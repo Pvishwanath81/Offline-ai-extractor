@@ -1,0 +1,42 @@
+paths:
+  data_dir: "data"
+  cache_dir: "cache"
+  logs_dir: "logs"
+  exports_dir: "exports"
+  schemas_dir: "schemas"
+  samples_dir: "samples"
+  uploads_dir: "data/uploads"
+  db_path: "data/extractor.db"
+
+ollama:
+  model: "qwen2.5:3b-instruct-q4_K_M"
+  fallback_model: "qwen2.5:1.5b-instruct-q4_K_M"
+  host: "http://localhost:11434"
+  temperature: 0.0
+  num_ctx: 4096
+  max_retries: 2
+  timeout_seconds: 120
+
+whisper:
+  # These are populated automatically by `python setup.py` / `setup.sh`.
+  # binary_path used to be "whisper.cpp/main" in older whisper.cpp releases;
+  # current whisper.cpp (CMake build) produces "whisper.cpp/build/bin/whisper-cli".
+  binary_path: "whisper.cpp/build/bin/whisper-cli"
+  model_path: "whisper.cpp/models/ggml-base.en.bin"
+  language: "en"
+
+tesseract:
+  cmd_path: "tesseract"
+  lang: "eng"
+
+processing:
+  max_text_chars_for_llm: 6000
+  min_text_length: 5
+
+logging:
+  level: "INFO"
+  max_bytes: 1048576
+  backup_count: 3
+
+cache:
+  enabled: true

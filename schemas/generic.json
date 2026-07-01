@@ -1,0 +1,19 @@
+{
+  "title": "GenericDocument",
+  "type": "object",
+  "required": ["title", "summary", "key_entities"],
+  "properties": {
+    "title": {"type": "string"},
+    "document_date": {"type": ["string", "null"]},
+    "summary": {"type": "string"},
+    "key_entities": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "key_facts": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "category": {"type": ["string", "null"]}
+  }
+}

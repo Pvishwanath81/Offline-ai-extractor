@@ -1,0 +1,32 @@
+{
+  "title": "Invoice",
+  "type": "object",
+  "required": ["invoice_number", "invoice_date", "vendor_name", "total_amount", "line_items"],
+  "properties": {
+    "invoice_number": {"type": "string"},
+    "invoice_date": {"type": "string"},
+    "due_date": {"type": ["string", "null"]},
+    "vendor_name": {"type": "string"},
+    "vendor_address": {"type": ["string", "null"]},
+    "customer_name": {"type": ["string", "null"]},
+    "customer_address": {"type": ["string", "null"]},
+    "currency": {"type": ["string", "null"]},
+    "subtotal": {"type": ["number", "null"]},
+    "tax_amount": {"type": ["number", "null"]},
+    "total_amount": {"type": "number"},
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["description", "quantity", "unit_price", "amount"],
+        "properties": {
+          "description": {"type": "string"},
+          "quantity": {"type": "number"},
+          "unit_price": {"type": "number"},
+          "amount": {"type": "number"}
+        }
+      }
+    },
+    "payment_terms": {"type": ["string", "null"]}
+  }
+}

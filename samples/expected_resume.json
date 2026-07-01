@@ -1,0 +1,44 @@
+{
+  "full_name": "Alexandra Johnson",
+  "email": "alexandra.johnson@email.com",
+  "phone": "(415) 555-0198",
+  "location": "San Francisco, CA",
+  "summary": "Senior Software Engineer with 7+ years designing and shipping production Python/Go services.",
+  "skills": [
+    "Python",
+    "Go",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "REST APIs",
+    "GraphQL",
+    "Kafka",
+    "Terraform"
+  ],
+  "education": [
+    {
+      "institution": "University of Texas at Austin",
+      "degree": "B.Sc. Computer Science",
+      "year": "2018"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "DataStream Inc.",
+      "title": "Senior Software Engineer",
+      "start_date": "March 2021",
+      "end_date": "Present",
+      "description": "Led migration of monolith to microservices, reducing p99 latency by 40%."
+    },
+    {
+      "company": "CloudBase Corp.",
+      "title": "Software Engineer",
+      "start_date": "June 2018",
+      "end_date": "February 2021",
+      "description": "Built REST APIs serving 10M+ requests/day using Python + FastAPI."
+    }
+  ]
+}

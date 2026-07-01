@@ -1,0 +1,52 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# Offline AI Structured Data Extractor — Python dependencies
+#
+# Tested on Python 3.11, 3.12, 3.13 (Debian/Ubuntu/macOS).
+# All packages below have pre-built binary wheels on PyPI for all three
+# versions, so `pip install -r requirements.txt` should never require a
+# C/C++ compiler.
+#
+# Key fix vs original file:
+#   pandas 2.2.2 → >=2.2.3   (2.2.2 has no Python 3.13 wheel and fails to
+#                               build from source under GCC 14 due to a C++
+#                               [[maybe_unused]] attribute placement bug in
+#                               the bundled Cython-generated code)
+# ──────────────────────────────────────────────────────────────────────────────
+
+# UI
+streamlit>=1.38.0
+
+# PDF text extraction (pre-built wheels available for Py3.11-3.13)
+PyMuPDF>=1.24.10
+
+# OCR for images and scanned PDF pages
+pytesseract==0.3.13
+Pillow>=10.4.0
+
+# HTTP client used only for talking to local Ollama (localhost)
+requests>=2.32.3
+
+# JSON Schema validation
+jsonschema>=4.23.0
+
+# Tabular data (search results table, CSV export)
+# *** pandas 2.2.2 has NO Python 3.13 wheel and fails to compile ***
+# *** Use 2.2.3+ which ships pre-built wheels for Py3.11/3.12/3.13  ***
+pandas>=2.2.3
+
+# Configuration
+PyYAML>=6.0.2
+
+# Resource monitoring (CPU%, RAM)
+psutil>=6.0.0
+
+# Date parsing helpers
+python-dateutil>=2.9.0
+
+# FFmpeg Python bindings (used to invoke the system ffmpeg binary for
+# audio extraction from video; the actual ffmpeg binary must be installed
+# separately via your OS package manager)
+ffmpeg-python>=0.2.0
+
+# Testing
+pytest>=8.3.3

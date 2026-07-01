@@ -1,0 +1,29 @@
+{
+  "title": "Receipt",
+  "type": "object",
+  "required": ["merchant_name", "transaction_date", "total_amount", "items"],
+  "properties": {
+    "merchant_name": {"type": "string"},
+    "merchant_address": {"type": ["string", "null"]},
+    "transaction_date": {"type": "string"},
+    "transaction_time": {"type": ["string", "null"]},
+    "payment_method": {"type": ["string", "null"]},
+    "currency": {"type": ["string", "null"]},
+    "subtotal": {"type": ["number", "null"]},
+    "tax_amount": {"type": ["number", "null"]},
+    "tip_amount": {"type": ["number", "null"]},
+    "total_amount": {"type": "number"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "price"],
+        "properties": {
+          "name": {"type": "string"},
+          "quantity": {"type": ["number", "null"]},
+          "price": {"type": "number"}
+        }
+      }
+    }
+  }
+}

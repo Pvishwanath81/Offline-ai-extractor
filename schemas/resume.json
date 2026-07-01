@@ -1,0 +1,41 @@
+{
+  "title": "Resume",
+  "type": "object",
+  "required": ["full_name", "skills", "work_experience"],
+  "properties": {
+    "full_name": {"type": "string"},
+    "email": {"type": ["string", "null"]},
+    "phone": {"type": ["string", "null"]},
+    "location": {"type": ["string", "null"]},
+    "summary": {"type": ["string", "null"]},
+    "skills": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "institution": {"type": "string"},
+          "degree": {"type": ["string", "null"]},
+          "year": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "work_experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["company", "title"],
+        "properties": {
+          "company": {"type": "string"},
+          "title": {"type": "string"},
+          "start_date": {"type": ["string", "null"]},
+          "end_date": {"type": ["string", "null"]},
+          "description": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}
